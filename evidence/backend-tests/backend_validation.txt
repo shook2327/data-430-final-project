@@ -1,0 +1,109 @@
+DATA 430 FINAL PROJECT
+Backend API Validation
+Sat Dec  5 15:26:17 CST 2026
+
+===== HEALTH CHECK =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:26:17 GMT
+server: uvicorn
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 827f004c-f52f-4a66-90a4-ee3db3017668
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== TABLE LISTING =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:26:17 GMT
+server: uvicorn
+content-length: 349
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 1b1ed59a-0a3e-4187-a086-7dcc54d01591
+
+{"table_count":17,"tables":["category_prices","category_sales","customer_analytics","customer_category_sales","customer_type_distribution","customers","daily_sales","discount_summary","inventory_status","monthly_sales","order_status_summary","orders","payment_method_summary","product_sales","products","revenue_by_city","revenue_by_customer_type"]}
+===== PRODUCTS SCHEMA =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:26:17 GMT
+server: uvicorn
+content-length: 523
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 4d624f76-2224-4da7-a529-0b507f09c655
+
+{"table":"products","columns":[{"column_name":"product_id","data_type":"integer","is_nullable":"NO"},{"column_name":"product_name","data_type":"text","is_nullable":"YES"},{"column_name":"category","data_type":"text","is_nullable":"YES"},{"column_name":"brand","data_type":"text","is_nullable":"YES"},{"column_name":"unit_price","data_type":"double precision","is_nullable":"YES"},{"column_name":"stock_quantity","data_type":"integer","is_nullable":"YES"},{"column_name":"is_active","data_type":"text","is_nullable":"YES"}]}
+===== READ-ONLY SQL QUERY =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:26:17 GMT
+server: uvicorn
+content-length: 97
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 87f4c5a2-b0e5-4d83-a235-899bc35be442
+
+{"columns":["total_products"],"row_count":1,"truncated":false,"rows":[{"total_products":100000}]}
+===== REJECTED DELETE QUERY =====
+HTTP/1.1 400 Bad Request
+date: Sat, 05 Dec 2026 21:26:17 GMT
+server: uvicorn
+content-length: 47
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: d7bdc35b-7129-4c7b-bed9-edf334c3dc64
+
+{"detail":"Only SELECT queries are permitted."}
+===== RESTRICTED TABLE ACCESS =====
+HTTP/1.1 403 Forbidden
+date: Sat, 05 Dec 2026 21:26:18 GMT
+server: uvicorn
+content-length: 50
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 4490393a-37d5-4e00-bac5-42ef3cb09c5b
+
+{"detail":"Access to this data is not permitted."}
+===== COMPLETED SPARK JOB =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:26:18 GMT
+server: uvicorn
+content-length: 324
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 9100fad6-8007-4109-a0c8-8496f9cb00a6
+
+{"job_id":"d84af5e1-7c91-4a34-8f00-0a940635e770","status":"COMPLETED","number":100,"submitted_at":"2026-12-05T21:22:55.290686+00:00","backend_instance":"instance-1","result":{"row_count":100,"sum":5050,"spark_version":"3.5.6"},"started_at":"2026-12-05T21:22:55.290966+00:00","finished_at":"2026-12-05T21:23:06.992882+00:00"}
+===== UNKNOWN SPARK JOB =====
+HTTP/1.1 404 Not Found
+date: Sat, 05 Dec 2026 21:26:18 GMT
+server: uvicorn
+content-length: 33
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 00b31b04-ec95-408d-9437-35642152d547
+
+{"detail":"Spark job not found."}
+===== SLOW RESPONSE =====
+{"status":"completed","delay_seconds":3.0}
+Total response time: 3.004027 seconds
+
+===== SIMULATED FAILURE =====
+HTTP/1.1 503 Service Unavailable
+date: Sat, 05 Dec 2026 21:26:21 GMT
+server: uvicorn
+content-length: 48
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: f6e6a02b-aa21-463e-aa95-682e9b0fe91d
+
+{"status":"simulated_failure","status_code":503}
+===== HEALTH AFTER FAILURE =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:26:22 GMT
+server: uvicorn
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 8df05315-2c2a-400e-b9f9-fb196e67c8d7
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== END OF VALIDATION =====
