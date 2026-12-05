@@ -1,0 +1,39 @@
+===== AFTER APPLICATION RECOVERY =====
+Sat Dec  5 16:16:07 CST 2026
+
+===== CONTAINER STATUS =====
+NAMES                   STATUS
+final_backend_1         Up 2 minutes
+final_sidecar_1         Up 8 minutes
+final_gateway           Up 7 minutes
+project2_spark_worker   Up 2 hours
+project2_postgres       Up 2 hours (healthy)
+project2_spark_master   Up 2 hours
+
+===== GATEWAY HEALTH =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 22:16:07 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: e27ab940-3420-4000-8af2-538339e07120
+x-envoy-upstream-service-time: 9
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== TABLE RETRIEVAL =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 22:16:07 GMT
+server: envoy
+content-length: 349
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 7c2e33cf-7010-40f0-82cc-329f7f06d494
+x-envoy-upstream-service-time: 8
+
+{"table_count":17,"tables":["category_prices","category_sales","customer_analytics","customer_category_sales","customer_type_distribution","customers","daily_sales","discount_summary","inventory_status","monthly_sales","order_status_summary","orders","payment_method_summary","product_sales","products","revenue_by_city","revenue_by_customer_type"]}
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::/failed_active_hc
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy

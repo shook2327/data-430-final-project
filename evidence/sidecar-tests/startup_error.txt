@@ -1,0 +1,2 @@
+[2026-12-05 21:54:20.174][1][debug][init] [source/common/init/watcher_impl.cc:31] init manager Server destroyed
+unable to bind domain socket with base_id=0, id=0, errno=98 (see --base-id option)

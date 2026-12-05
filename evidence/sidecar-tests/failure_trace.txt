@@ -1,0 +1,5 @@
+===== GATEWAY FAILURE =====
+{"request_id":"b3aac96b-9acb-4177-8905-7616c8afb881","response_flags":"-","upstream_cluster":"backend_cluster","upstream_host":"172.19.0.5:15001","start_time":"2026-12-05T22:11:53.455Z","protocol":"HTTP/1.1","path":"/api/tables","method":"GET","duration_ms":1,"response_code":503,"backend_instance":null}
+
+===== MATCHING SIDECAR FAILURE =====
+{"request_id":"b3aac96b-9acb-4177-8905-7616c8afb881","start_time":"2026-12-05T22:11:53.455Z","response_flags":"UF","upstream_host":"127.0.0.1:8000","upstream_cluster":"local_app","path":"/api/tables","method":"GET","response_code":503,"sidecar":"instance-1","backend_instance":null,"duration_ms":0}

@@ -68,8 +68,17 @@ static_resources:
   clusters:
     - name: backend_cluster
       connect_timeout: 2s
-      type: STATIC
+      type: STRICT_DNS
       lb_policy: ROUND_ROBIN
+
+      # Check backend health through the sidecar.
+      health_checks:
+        - timeout: 2s
+          interval: 5s
+          unhealthy_threshold: 3
+          healthy_threshold: 2
+          http_health_check:
+            path: "/health"
 
       load_assignment:
         cluster_name: backend_cluster
@@ -78,5 +87,5 @@ static_resources:
               - endpoint:
                   address:
                     socket_address:
-                      address: 127.0.0.1
-                      port_value: 8000
+                      address: final_sidecar_1
+                      port_value: 15001

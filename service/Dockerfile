@@ -24,4 +24,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app ./app
 
 # Start the backend on loopback only.
-CMD ["sh", "-c", "exec uvicorn app.main:app --host 127.0.0.1 --port ${BACKEND_PORT:-8000}"]
+CMD ["sh", "-c", "exec uvicorn app.main:app --timeout-keep-alive 65 --host 127.0.0.1 --port ${BACKEND_PORT:-8000}"]

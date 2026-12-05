@@ -1,0 +1,14 @@
+Sat Dec  5 16:21:02 CST 2026
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== RECENT HEALTH CHECK LOGS =====
+{"response_flags":"-","sidecar":"instance-1","start_time":"2026-12-05T22:20:33.412Z","duration_ms":11,"backend_instance":"instance-1","upstream_cluster":"local_app","path":"/health","method":"GET","response_code":200,"upstream_host":"127.0.0.1:8000","request_id":"6087dc43-5ed3-4118-b87c-9d47f76ebe49"}
+{"request_id":"62cf22ad-ceee-4276-965e-89ab36ea8644","upstream_cluster":"local_app","upstream_host":"127.0.0.1:8000","response_flags":"-","response_code":200,"backend_instance":"instance-1","method":"GET","sidecar":"instance-1","duration_ms":8,"path":"/health","start_time":"2026-12-05T22:20:38.423Z"}
+{"method":"GET","duration_ms":8,"start_time":"2026-12-05T22:20:43.433Z","upstream_host":"127.0.0.1:8000","sidecar":"instance-1","response_code":200,"response_flags":"-","path":"/health","backend_instance":"instance-1","request_id":"027074c0-2517-41a4-a1e3-f5bda730b8f3","upstream_cluster":"local_app"}
+{"upstream_cluster":"local_app","upstream_host":"127.0.0.1:8000","backend_instance":"instance-1","method":"GET","path":"/health","duration_ms":9,"response_flags":"-","request_id":"2e851201-42bb-4ae8-b9be-1ccabcf2fa83","response_code":200,"sidecar":"instance-1","start_time":"2026-12-05T22:20:48.442Z"}
+{"method":"GET","request_id":"05dfa92f-1312-47dc-b266-595627df9cd3","sidecar":"instance-1","path":"/health","upstream_host":"127.0.0.1:8000","start_time":"2026-12-05T22:20:53.453Z","response_code":200,"backend_instance":"instance-1","response_flags":"-","duration_ms":8,"upstream_cluster":"local_app"}
+{"request_id":"1c22d378-2835-4a38-b306-beaee19ec249","start_time":"2026-12-05T22:20:58.463Z","response_code":200,"upstream_host":"127.0.0.1:8000","upstream_cluster":"local_app","path":"/health","duration_ms":10,"method":"GET","response_flags":"-","sidecar":"instance-1","backend_instance":"instance-1"}

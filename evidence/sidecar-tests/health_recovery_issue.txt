@@ -1,0 +1,22 @@
+Sat Dec  5 16:18:28 CST 2026
+===== GATEWAY HEALTH STATISTICS =====
+cluster.backend_cluster.health_check.attempt: 106
+cluster.backend_cluster.health_check.degraded: 0
+cluster.backend_cluster.health_check.failure: 66
+cluster.backend_cluster.health_check.healthy: 0
+cluster.backend_cluster.health_check.network_failure: 0
+cluster.backend_cluster.health_check.passive_failure: 0
+cluster.backend_cluster.health_check.success: 40
+cluster.backend_cluster.health_check.verify_cluster: 0
+
+===== SIDECAR HEALTH REQUEST LOGS =====
+{"method":"GET","sidecar":"instance-1","start_time":"2026-12-05T22:17:33.039Z","duration_ms":0,"response_flags":"UC","request_id":"aef56045-151b-42a6-bc52-e16873660e90","backend_instance":null,"upstream_host":"127.0.0.1:8000","path":"/health","upstream_cluster":"local_app","response_code":503}
+{"response_code":200,"response_flags":"-","upstream_host":"127.0.0.1:8000","backend_instance":"instance-1","duration_ms":9,"path":"/health","start_time":"2026-12-05T22:17:38.040Z","sidecar":"instance-1","upstream_cluster":"local_app","method":"GET","request_id":"13f0ce9f-7c1d-4fb9-a5f2-2858c01d0646"}
+{"request_id":"279c9363-9cf4-4488-b5f1-4a1d5f0faf3e","start_time":"2026-12-05T22:17:43.050Z","method":"GET","sidecar":"instance-1","backend_instance":null,"response_code":503,"upstream_host":"127.0.0.1:8000","path":"/health","response_flags":"UC","duration_ms":0,"upstream_cluster":"local_app"}
+{"path":"/health","duration_ms":8,"response_flags":"-","upstream_cluster":"local_app","upstream_host":"127.0.0.1:8000","response_code":200,"request_id":"23b307a5-2048-492d-a535-af874c790931","start_time":"2026-12-05T22:17:48.052Z","sidecar":"instance-1","backend_instance":"instance-1","method":"GET"}
+{"response_flags":"-","duration_ms":11,"method":"GET","request_id":"951978cd-d930-47c2-9ef1-14b58a022da7","sidecar":"instance-1","path":"/health","start_time":"2026-12-05T22:17:53.062Z","backend_instance":"instance-1","response_code":200,"upstream_cluster":"local_app","upstream_host":"127.0.0.1:8000"}
+{"request_id":"ea896f74-da0f-44ee-ac38-e35b5fb0c19e","sidecar":"instance-1","upstream_cluster":"local_app","start_time":"2026-12-05T22:17:58.074Z","path":"/health","response_flags":"-","backend_instance":"instance-1","upstream_host":"127.0.0.1:8000","duration_ms":9,"method":"GET","response_code":200}
+{"duration_ms":0,"upstream_cluster":"local_app","backend_instance":null,"response_code":503,"sidecar":"instance-1","start_time":"2026-12-05T22:18:03.083Z","method":"GET","response_flags":"UC","request_id":"5171ea62-e6d8-4b0c-8e46-e51edf8945d9","path":"/health","upstream_host":"127.0.0.1:8000"}
+{"response_code":200,"upstream_host":"127.0.0.1:8000","sidecar":"instance-1","backend_instance":"instance-1","duration_ms":7,"start_time":"2026-12-05T22:18:08.084Z","upstream_cluster":"local_app","path":"/health","response_flags":"-","request_id":"28ede307-6a65-4b9a-b3c7-4cce8586fd6f","method":"GET"}
+{"upstream_cluster":"local_app","response_flags":"-","path":"/health","start_time":"2026-12-05T22:18:13.093Z","method":"GET","response_code":200,"upstream_host":"127.0.0.1:8000","request_id":"1b7c0f88-e17e-495c-ba91-7f3c0d55af64","sidecar":"instance-1","backend_instance":"instance-1","duration_ms":10}
+{"method":"GET","request_id":"03c1db64-edfe-4b83-9100-7092cb631617","start_time":"2026-12-05T22:18:18.103Z","response_code":200,"backend_instance":"instance-1","path":"/health","sidecar":"instance-1","response_flags":"-","upstream_cluster":"local_app","upstream_host":"127.0.0.1:8000","duration_ms":10}

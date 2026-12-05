@@ -1,0 +1,17 @@
+===== BEFORE APPLICATION OUTAGE =====
+Sat Dec  5 16:10:03 CST 2026
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 22:10:02 GMT
+server: envoy
+content-length: 349
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: fc884a5a-f843-49c0-9e00-bdf2733ea39d
+x-envoy-upstream-service-time: 13
+
+{"table_count":17,"tables":["category_prices","category_sales","customer_analytics","customer_category_sales","customer_type_distribution","customers","daily_sales","discount_summary","inventory_status","monthly_sales","order_status_summary","orders","payment_method_summary","product_sales","products","revenue_by_city","revenue_by_customer_type"]}
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::/failed_active_hc
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy

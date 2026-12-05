@@ -1,0 +1,10 @@
+HTTP/1.1 202 Accepted
+date: Sat, 05 Dec 2026 22:21:08 GMT
+server: envoy
+content-length: 177
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 2bde7805-b113-4e77-ac5b-923af5aa96f9
+x-envoy-upstream-service-time: 15
+
+{"job_id":"8215117f-c5ab-4969-9c57-54ccf3879caa","status":"PENDING","number":100,"submitted_at":"2026-12-05T22:21:08.973769+00:00","backend_instance":"instance-1","result":null}
