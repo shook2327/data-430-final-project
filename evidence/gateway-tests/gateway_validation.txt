@@ -1,0 +1,54 @@
+DATA 430 FINAL PROJECT
+Initial Envoy Gateway Validation
+Sat Dec  5 15:48:56 CST 2026
+
+===== ENVOY VERSION =====
+
+envoy  version: f30db0a84189cf3e681687a4a2fa1788062592d0/1.31.10/Clean/RELEASE/BoringSSL
+
+
+===== HEALTH THROUGH GATEWAY =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:48:57 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: c3c040c8-2afa-4c49-b786-32f9e9eb46ec
+x-envoy-upstream-service-time: 41
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== TABLES THROUGH GATEWAY =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:48:57 GMT
+server: envoy
+content-length: 349
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 208e01ee-58a7-4cc0-b20f-3441ae1d7cff
+x-envoy-upstream-service-time: 8
+
+{"table_count":17,"tables":["category_prices","category_sales","customer_analytics","customer_category_sales","customer_type_distribution","customers","daily_sales","discount_summary","inventory_status","monthly_sales","order_status_summary","orders","payment_method_summary","product_sales","products","revenue_by_city","revenue_by_customer_type"]}
+===== SQL QUERY THROUGH GATEWAY =====
+HTTP/1.1 200 OK
+date: Sat, 05 Dec 2026 21:48:57 GMT
+server: envoy
+content-length: 97
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 5caaa6c5-0d92-45c2-8d46-603b428ca51e
+x-envoy-upstream-service-time: 18
+
+{"columns":["total_products"],"row_count":1,"truncated":false,"rows":[{"total_products":100000}]}
+===== SIMULATED FAILURE =====
+HTTP/1.1 503 Service Unavailable
+date: Sat, 05 Dec 2026 21:48:58 GMT
+server: envoy
+content-length: 48
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 84913a80-1923-46ae-975a-17421a176a70
+x-envoy-upstream-service-time: 2
+
+{"status":"simulated_failure","status_code":503}
+===== END OF VALIDATION =====
