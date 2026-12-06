@@ -1,0 +1,27 @@
+Sun Dec  6 12:19:52 CST 2026
+
+===== GATEWAY HEALTH =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:19:52 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: b26ed6be-30ea-4032-a5e3-6dbbd8e6eecb
+x-envoy-upstream-service-time: 9
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== RUNNING CONTAINERS =====
+NAMES                   STATUS
+final_backend_1         Up 49 minutes
+final_sidecar_1         Up 49 minutes
+final_gateway           Up 9 minutes
+project2_spark_worker   Up About an hour
+project2_postgres       Up 22 hours (healthy)
+project2_spark_master   Up 22 hours

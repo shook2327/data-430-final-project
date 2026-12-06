@@ -1,0 +1,9 @@
+===== GATEWAY-GENERATED 404 =====
+HTTP/1.1 404 Not Found
+date: Sun, 06 Dec 2026 18:10:34 GMT
+server: envoy
+content-length: 0
+
+
+===== GATEWAY ACCESS LOG =====
+{"upstream_host":null,"method":"GET","start_time":"2026-12-06T18:10:35.138Z","duration_ms":0,"upstream_cluster":null,"request_id":"e44d1cfc-9fe7-444a-85a2-69d5ad0c28a3","backend_instance":null,"response_flags":"NR","protocol":"HTTP/1.1","response_code":404,"path":"/unmatched-route"}

@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:16:57 GMT
+server: envoy
+content-length: 324
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: c593fb49-82f9-4d45-9f93-ea70b9bb2976
+x-envoy-upstream-service-time: 2
+
+{"job_id":"5099a8d6-fa2f-4981-a32f-f34608c3001a","status":"COMPLETED","number":100,"submitted_at":"2026-12-06T18:15:55.678233+00:00","backend_instance":"instance-1","result":{"row_count":100,"sum":5050,"spark_version":"3.5.6"},"started_at":"2026-12-06T18:15:55.679398+00:00","finished_at":"2026-12-06T18:16:11.726523+00:00"}

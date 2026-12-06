@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:05:24 GMT
+server: envoy
+content-length: 349
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 21c9b5ad-678e-474d-952a-8b9c7d3ba613
+x-envoy-upstream-service-time: 6
+
+{"table_count":17,"tables":["category_prices","category_sales","customer_analytics","customer_category_sales","customer_type_distribution","customers","daily_sales","discount_summary","inventory_status","monthly_sales","order_status_summary","orders","payment_method_summary","product_sales","products","revenue_by_city","revenue_by_customer_type"]}

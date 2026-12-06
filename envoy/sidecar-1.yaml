@@ -58,6 +58,14 @@ static_resources:
                     - name: local_service
                       domains: ["*"]
                       routes:
+                        # Match the gateway's Spark timeout.
+                        - match:
+                            prefix: "/api/spark/jobs"
+                          route:
+                            cluster: local_app
+                            timeout: 120s
+
+                        # Standard application requests.
                         - match:
                             prefix: "/"
                           route:

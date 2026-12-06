@@ -1,0 +1,41 @@
+===== RESTORED RATE LIMIT CONFIGURATION =====
+Sun Dec  6 12:08:35 CST 2026
+              token_bucket:
+                max_tokens: 100
+                tokens_per_fill: 100
+                fill_interval: 1s
+              filter_enabled:
+
+===== GATEWAY HEALTH =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:08:35 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: c97dbfd1-e219-46d5-a3d2-7e51c443f45e
+x-envoy-upstream-service-time: 5
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== TABLE RETRIEVAL =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:08:35 GMT
+server: envoy
+content-length: 349
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 9ee92d20-c761-4cb3-a78c-80ed5a0fb55a
+x-envoy-upstream-service-time: 3
+
+{"table_count":17,"tables":["category_prices","category_sales","customer_analytics","customer_category_sales","customer_type_distribution","customers","daily_sales","discount_summary","inventory_status","monthly_sales","order_status_summary","orders","payment_method_summary","product_sales","products","revenue_by_city","revenue_by_customer_type"]}
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== RATE LIMITING METRICS =====
+edge_rate_limiter.http_local_rate_limit.enabled: 2
+edge_rate_limiter.http_local_rate_limit.enforced: 0
+edge_rate_limiter.http_local_rate_limit.ok: 2
+edge_rate_limiter.http_local_rate_limit.rate_limited: 0

@@ -1,0 +1,8 @@
+===== GATEWAY RETRY LOG =====
+{"protocol":"HTTP/1.1","start_time":"2026-12-06T17:34:35.303Z","upstream_host":"172.19.0.5:15001","upstream_cluster":"backend_cluster","response_code":503,"backend_instance":"instance-1","response_flags":"URX","duration_ms":93,"method":"GET","path":"/api/fail?code=503","request_id":"c93736e4-0a9f-4667-a9b8-7189fc8d6bf9"}
+
+===== SIDECAR RETRY LOGS =====
+{"upstream_cluster":"local_app","sidecar":"instance-1","response_code":503,"request_id":"c93736e4-0a9f-4667-a9b8-7189fc8d6bf9","backend_instance":"instance-1","duration_ms":10,"start_time":"2026-12-06T17:34:35.304Z","path":"/api/fail?code=503","response_flags":"-","method":"GET","upstream_host":"127.0.0.1:8000"}
+{"request_id":"c93736e4-0a9f-4667-a9b8-7189fc8d6bf9","upstream_host":"127.0.0.1:8000","duration_ms":2,"path":"/api/fail?code=503","start_time":"2026-12-06T17:34:35.335Z","response_flags":"-","sidecar":"instance-1","method":"GET","upstream_cluster":"local_app","response_code":503,"backend_instance":"instance-1"}
+{"upstream_host":"127.0.0.1:8000","upstream_cluster":"local_app","response_code":503,"sidecar":"instance-1","backend_instance":"instance-1","duration_ms":2,"request_id":"c93736e4-0a9f-4667-a9b8-7189fc8d6bf9","start_time":"2026-12-06T17:34:35.351Z","path":"/api/fail?code=503","response_flags":"-","method":"GET"}
+{"start_time":"2026-12-06T17:34:35.392Z","request_id":"c93736e4-0a9f-4667-a9b8-7189fc8d6bf9","upstream_cluster":"local_app","response_flags":"-","sidecar":"instance-1","method":"GET","upstream_host":"127.0.0.1:8000","duration_ms":4,"response_code":503,"backend_instance":"instance-1","path":"/api/fail?code=503"}

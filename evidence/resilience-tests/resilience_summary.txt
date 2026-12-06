@@ -1,0 +1,125 @@
+DATA 430 Final Project
+Phase 6: Resilience Features Validation
+December 6, 2026
+
+1. AUTOMATIC RETRIES
+Result: PASS
+Configured retries: 3
+Client requests: 1
+Upstream attempts: 4
+Retry counter increase: 3
+Retry limit exceeded: 1
+Final HTTP response: 503
+Response flag: URX
+Gateway duration: 93 ms
+All four upstream attempts shared the same request ID.
+
+2. REQUEST TIMEOUTS
+Result: PASS
+Standard route timeout: 15 seconds
+Per-attempt timeout: 5 seconds
+Spark route timeout: 120 seconds
+
+2-second request: HTTP 200, 2.014486 seconds
+7-second request: HTTP 504, 15.008946 seconds
+20-second request: HTTP 504, 15.007525 seconds
+
+Per-attempt timeout increase: 4
+Overall timeout increase: 2
+Additional retries: 4
+Response flag: UT
+
+3. CIRCUIT BREAKERS
+Result: PASS
+
+Temporary testing thresholds:
+Maximum connections: 2
+Maximum pending requests: 2
+Maximum outstanding requests: 4
+Maximum concurrent retries: 0
+
+Concurrent requests: 12
+Successful requests: 5
+Rejected requests: 7
+Connection overflow increase: 3
+Pending request overflow increase: 7
+Rejected response: HTTP 503
+Response flag: UO
+Overloaded response header: true
+
+Three successful requests completed in approximately
+3 seconds. Two completed in approximately 6 seconds,
+consistent with waiting for upstream capacity.
+
+Intended configuration restored:
+Maximum connections: 100
+Maximum pending requests: 50
+Maximum outstanding requests: 200
+Maximum concurrent retries: 3
+
+4. LOCAL RATE LIMITING
+Result: PASS
+
+Temporary testing configuration:
+Maximum tokens: 5
+Tokens per refill: 5
+Refill interval: 10 seconds
+
+Total requests: 15
+Successful requests: 5
+Rate-limited requests: 10
+Total experiment duration: 0.071 seconds
+
+Enabled counter: 15
+OK counter: 5
+Rate-limited counter: 10
+Enforced counter: 10
+
+Rejected response: HTTP 429
+Response flag: RL
+The x-envoy-ratelimited header was not observed.
+
+Successful HTTP 200 response after token replenishment.
+
+Intended configuration restored:
+Maximum tokens: 100
+Tokens per refill: 100
+Refill interval: 1 second
+
+5. RESPONSE FLAGS
+Result: PASS
+
+-   No proxy response flag
+UF  Upstream connection failure
+URX Upstream retry limit exceeded
+UT  Upstream request timeout
+UO  Upstream overflow
+RL  Rate limited
+NR  No matching route
+
+NR was demonstrated using a temporary restricted route
+configuration. The original catch-all route was restored.
+
+6. FINAL SPARK VALIDATION
+Result: PASS
+
+Job ID: 5099a8d6-fa2f-4981-a32f-f34608c3001a
+Submission response: HTTP 202
+Retrieval response: HTTP 200
+Final status: COMPLETED
+Record count: 100
+Calculated sum: 5050
+Spark version: 3.5.6
+Processing duration: approximately 16.05 seconds
+Final gateway retry counter: 0
+
+7. CONCLUSION
+
+All four major resilience features were successfully
+implemented and demonstrated through controlled tests.
+
+Temporary testing configurations were preserved as
+evidence, and intended configuration values were restored.
+
+PostgreSQL and Spark functionality remained available
+following the resilience configuration changes.

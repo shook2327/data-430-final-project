@@ -1,0 +1,23 @@
+CIRCUIT BREAKER CONCURRENCY TEST
+Concurrent requests: 12
+Requested delay: 3 seconds
+
+Request   HTTP      Seconds     Overloaded
+------------------------------------------------
+1         503       0.033       true
+2         503       0.032       true
+3         200       3.029       -
+4         200       6.032       -
+5         200       6.025       -
+6         503       0.029       true
+7         503       0.032       true
+8         503       0.028       true
+9         200       3.024       -
+10        503       0.025       true
+11        503       0.026       true
+12        200       3.028       -
+
+===== RESPONSE SUMMARY =====
+HTTP 503: 7
+HTTP 200: 5
+Total requests: 12

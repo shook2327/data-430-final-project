@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 17:36:52 GMT
+server: envoy
+content-length: 42
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 49392483-2026-43fd-be9c-1c961a32c61c
+x-envoy-upstream-service-time: 2007
+
+{"status":"completed","delay_seconds":2.0}
+Total duration: 2.014486 seconds

@@ -1,0 +1,10 @@
+HTTP/1.1 503 Service Unavailable
+date: Sun, 06 Dec 2026 17:34:34 GMT
+server: envoy
+content-length: 48
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: c93736e4-0a9f-4667-a9b8-7189fc8d6bf9
+x-envoy-upstream-service-time: 92
+
+{"status":"simulated_failure","status_code":503}
