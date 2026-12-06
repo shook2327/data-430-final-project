@@ -1,0 +1,33 @@
+ROUND-ROBIN LOAD BALANCING TEST
+Total requests: 20
+Endpoint: /api/tables
+
+Request 01: HTTP 200 | instance-1 | 18.16 ms
+Request 02: HTTP 200 | instance-2 | 7.33 ms
+Request 03: HTTP 200 | instance-1 | 5.90 ms
+Request 04: HTTP 200 | instance-2 | 5.99 ms
+Request 05: HTTP 200 | instance-1 | 6.14 ms
+Request 06: HTTP 200 | instance-2 | 5.70 ms
+Request 07: HTTP 200 | instance-1 | 5.89 ms
+Request 08: HTTP 200 | instance-2 | 5.83 ms
+Request 09: HTTP 200 | instance-1 | 5.77 ms
+Request 10: HTTP 200 | instance-2 | 5.56 ms
+Request 11: HTTP 200 | instance-1 | 5.82 ms
+Request 12: HTTP 200 | instance-2 | 5.57 ms
+Request 13: HTTP 200 | instance-1 | 5.07 ms
+Request 14: HTTP 200 | instance-2 | 5.26 ms
+Request 15: HTTP 200 | instance-1 | 5.08 ms
+Request 16: HTTP 200 | instance-2 | 6.61 ms
+Request 17: HTTP 200 | instance-1 | 15.84 ms
+Request 18: HTTP 200 | instance-2 | 11.98 ms
+Request 19: HTTP 200 | instance-1 | 11.02 ms
+Request 20: HTTP 200 | instance-2 | 10.29 ms
+
+===== BACKEND DISTRIBUTION =====
+instance-1: 10 requests (50.0%)
+instance-2: 10 requests (50.0%)
+
+===== HTTP RESPONSE SUMMARY =====
+HTTP 200: 20
+
+Average response time: 7.74 ms

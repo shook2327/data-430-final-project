@@ -1,0 +1,110 @@
+# DATA 430 Final Project
+# Envoy Sidecar - Backend Instance 1
+
+admin:
+  address:
+    socket_address:
+      address: 0.0.0.0
+      port_value: 9903
+
+node:
+  id: sidecar-instance-2
+  cluster: data_api_sidecars
+
+static_resources:
+
+  # Accept incoming traffic from the gateway.
+  listeners:
+    - name: inbound_listener
+      address:
+        socket_address:
+          address: 0.0.0.0
+          port_value: 15002
+
+      filter_chains:
+        - filters:
+            - name: envoy.filters.network.http_connection_manager
+              typed_config:
+                "@type": type.googleapis.com/envoy.extensions.filters.network.http_connection_manager.v3.HttpConnectionManager
+                stat_prefix: inbound_http
+                codec_type: AUTO
+
+                # Preserve request IDs received from the gateway.
+                use_remote_address: false
+
+                # Record instance-specific traffic.
+                access_log:
+                  - name: envoy.access_loggers.stdout
+                    typed_config:
+                      "@type": type.googleapis.com/envoy.extensions.access_loggers.stream.v3.StdoutAccessLog
+                      log_format:
+                        json_format:
+                          start_time: "%START_TIME%"
+                          sidecar: "instance-2"
+                          method: "%REQ(:METHOD)%"
+                          path: "%REQ(:PATH)%"
+                          response_code: "%RESPONSE_CODE%"
+                          response_flags: "%RESPONSE_FLAGS%"
+                          duration_ms: "%DURATION%"
+                          upstream_host: "%UPSTREAM_HOST%"
+                          upstream_cluster: "%UPSTREAM_CLUSTER%"
+                          request_id: "%REQ(X-REQUEST-ID)%"
+                          backend_instance: "%RESP(X-BACKEND-INSTANCE)%"
+
+                # Forward requests to the local application.
+                route_config:
+                  name: inbound_routes
+                  virtual_hosts:
+                    - name: local_service
+                      domains: ["*"]
+                      routes:
+                        # Match the gateway's Spark timeout.
+                        - match:
+                            prefix: "/api/spark/jobs"
+                          route:
+                            cluster: local_app
+                            timeout: 120s
+
+                        # Standard application requests.
+                        - match:
+                            prefix: "/"
+                          route:
+                            cluster: local_app
+                            timeout: 30s
+
+                http_filters:
+                  - name: envoy.filters.http.router
+                    typed_config:
+                      "@type": type.googleapis.com/envoy.extensions.filters.http.router.v3.Router
+
+  # The local application is reachable only on loopback.
+  clusters:
+    - name: local_app
+      connect_timeout: 1s
+      type: STATIC
+      lb_policy: ROUND_ROBIN
+
+      circuit_breakers:
+        thresholds:
+          - priority: DEFAULT
+            max_connections: 50
+            max_pending_requests: 25
+            max_requests: 100
+
+      health_checks:
+        - timeout: 1s
+          interval: 5s
+          unhealthy_threshold: 3
+          healthy_threshold: 2
+          http_health_check:
+            path: "/health"
+
+      load_assignment:
+        cluster_name: local_app
+        endpoints:
+          - lb_endpoints:
+              - endpoint:
+                  address:
+                    socket_address:
+                      address: 127.0.0.1
+                      port_value: 8001

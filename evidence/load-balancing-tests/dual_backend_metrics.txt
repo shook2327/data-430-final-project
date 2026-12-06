@@ -1,0 +1,10 @@
+Component          Before     After    Change
+---------------------------------------------
+Gateway                 1        21       +20
+Sidecar 1             708       726       +18
+Sidecar 2               7        25       +18
+
+===== TRAFFIC COMPARISON =====
+Gateway request increase: 20
+Combined sidecar increase: 36
+Additional sidecar traffic: 16

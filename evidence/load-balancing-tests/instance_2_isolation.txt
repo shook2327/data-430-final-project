@@ -1,0 +1,26 @@
+===== DIRECT BACKEND ACCESS FROM MAC =====
+
+===== DIRECT BACKEND ACCESS FROM GATEWAY =====
+OCI runtime exec failed: exec failed: unable to start container process: exec: "curl": executable file not found in $PATH
+
+===== INTERNAL LOOPBACK ACCESS =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:49:20 GMT
+server: uvicorn
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-2
+x-request-id: b5de9aab-aeb1-473c-a7a3-b9e7993138dd
+
+{"status":"healthy","instance":"instance-2","postgresql":true,"spark":true}
+===== ACCESS THROUGH SIDECAR 2 =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:49:20 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-2
+x-request-id: daf10704-e668-40f7-8b7d-93b7f49adb70
+x-envoy-upstream-service-time: 7
+
+{"status":"healthy","instance":"instance-2","postgresql":true,"spark":true}

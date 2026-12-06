@@ -1,0 +1,24 @@
+Sun Dec  6 12:34:15 CST 2026
+
+===== GATEWAY CLUSTERS =====
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+
+===== SIDECAR 1 CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== SIDECAR 2 CLUSTER =====
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== GATEWAY HEALTH =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:34:15 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-2
+x-request-id: cd37a347-e06a-4090-af75-5d47e84cd2c7
+x-envoy-upstream-service-time: 7
+
+{"status":"healthy","instance":"instance-2","postgresql":true,"spark":true}

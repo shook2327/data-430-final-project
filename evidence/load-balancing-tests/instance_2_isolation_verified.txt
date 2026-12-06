@@ -1,0 +1,20 @@
+===== DIRECT BACKEND ACCESS FROM MAC =====
+curl: (7) Failed to connect to 127.0.0.1 port 8001 after 2 ms: Couldn't connect to server
+Curl exit code: 7
+
+===== DIRECT ACCESS FROM ANOTHER CONTAINER =====
+curl: (7) Failed to connect to final_sidecar_2 port 8001 after 3 ms: Couldn't connect to server
+Curl exit code: 7
+
+===== SIDECAR ACCESS FROM ANOTHER CONTAINER =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:50:43 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-2
+x-request-id: 6da175c8-4217-445d-858d-b4a119da3ebc
+x-envoy-upstream-service-time: 6
+
+{"status":"healthy","instance":"instance-2","postgresql":true,"spark":true}
+Curl exit code: 0

@@ -1,0 +1,24 @@
+===== SYSTEM HEALTH AFTER REINTEGRATION =====
+Sun Dec  6 12:42:20 CST 2026
+
+===== GATEWAY CLUSTERS =====
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+
+===== SIDECAR 1 =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== SIDECAR 2 =====
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== RUNNING CONTAINERS =====
+NAMES                   STATUS
+final_backend_2         Up About a minute
+final_sidecar_2         Up 13 minutes
+final_backend_1         Up About an hour
+final_sidecar_1         Up About an hour
+final_gateway           Up 8 minutes
+project2_spark_worker   Up 2 hours
+project2_postgres       Up 22 hours (healthy)
+project2_spark_master   Up 22 hours

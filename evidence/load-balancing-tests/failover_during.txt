@@ -1,0 +1,31 @@
+===== FAILOVER TEST: BACKEND 2 STOPPED =====
+Sun Dec  6 12:39:09 CST 2026
+
+===== GATEWAY CLUSTERS =====
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::/failed_active_hc
+
+===== SIDECAR 1 =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== SIDECAR 2 =====
+local_app::127.0.0.1:8001::health_flags::/failed_active_hc
+
+===== CONTAINER STATUS =====
+NAMES                          STATUS
+final_backend_2                Exited (0) 46 seconds ago
+final_sidecar_2                Up 10 minutes
+final_backend_1                Up About an hour
+final_sidecar_1                Up About an hour
+final_gateway                  Up 5 minutes
+project2_airflow_webserver     Exited (143) 22 hours ago
+project2_airflow_scheduler     Exited (143) 22 hours ago
+project2-airflow-init-1        Exited (0) 4 weeks ago
+project2_spark_worker          Up 2 hours
+project2_postgres              Up 22 hours (healthy)
+project2_spark_master          Up 22 hours
+project1-airflow-scheduler-1   Exited (1) 22 hours ago
+project1-airflow-webserver-1   Exited (137) 22 hours ago
+project1-airflow-init-1        Exited (0) 7 weeks ago
+project1_postgres              Exited (0) 22 hours ago

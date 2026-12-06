@@ -1,0 +1,139 @@
+DATA 430 Final Project
+Phase 7: Second Backend and Load Balancing
+December 6, 2026
+
+1. SECOND BACKEND DEPLOYMENT
+Result: PASS
+
+Backend identifier: instance-2
+Backend loopback port: 8001
+Sidecar listener: 15002
+Sidecar admin interface: 9903
+
+Reused existing FastAPI Docker image version 1.1.
+Instance-specific settings supplied through environment variables.
+Both backends share PostgreSQL and Spark infrastructure.
+
+Initial sidecar health check failure resolved automatically.
+No configuration changes or restarts were required.
+
+2. GATEWAY LOAD BALANCING
+Result: PASS
+
+Standard cluster: backend_cluster
+Load balancing policy: ROUND_ROBIN
+Endpoints:
+  final_sidecar_1:15001
+  final_sidecar_2:15002
+
+Dedicated Spark cluster: spark_cluster
+Endpoint:
+  final_sidecar_1:15001
+
+Healthy panic threshold set to zero in both gateway clusters.
+
+3. ROUND-ROBIN EXPERIMENT
+Result: PASS
+
+Total requests: 20
+Successful responses: 20
+Instance 1: 10 requests (50%)
+Instance 2: 10 requests (50%)
+Perfect alternating request sequence.
+Average latency: 7.74 ms
+
+4. OBSERVABILITY COMPARISON
+Result: PASS
+
+Gateway downstream request increase: 20
+Sidecar 1 downstream request increase: 18
+Sidecar 2 downstream request increase: 18
+Combined sidecar request increase: 36
+Additional requests: 16
+
+Additional requests are consistent with periodic
+gateway health check traffic.
+Exact attribution has not yet been independently verified.
+
+5. AUTOMATIC FAILOVER
+Result: PASS
+
+Stopped backend instance 2 while leaving sidecar 2 running.
+Gateway and sidecar health checks detected the failure.
+
+Total tested requests: 20
+Successful responses: 20
+Instance 1: 20 requests (100%)
+Instance 2: 0 requests
+Client errors: 0
+
+Requests were tested after failure detection.
+
+6. AUTOMATIC RECOVERY AND REINTEGRATION
+Result: PASS
+
+Restarted backend instance 2.
+No gateway or sidecar restarts were required.
+
+Total requests: 20
+Successful responses: 20
+Instance 1: 10 requests (50%)
+Instance 2: 10 requests (50%)
+Average latency: 42.86 ms
+
+First two requests exhibited substantially higher latency.
+The exact cause was not established.
+Further performance testing is planned.
+
+All eight containers running.
+All five upstream endpoint entries healthy.
+
+7. DEDICATED SPARK ROUTING
+Result: PASS
+
+Job ID: fe2c3ea5-5494-49bd-b346-71689ee517c0
+Submission response: HTTP 202
+Status responses: Five HTTP 200 responses
+All six requests served by instance-1.
+Final job status: COMPLETED
+
+Records processed: 1000
+Calculated sum: 500500
+Spark version: 3.5.6
+Processing duration: approximately 8.22 seconds
+
+Original Spark cluster request count: 6
+Retry count: 0
+Timeout count: 0
+
+Standard API requests continued to use both backends.
+
+8. DESIGN DECISION AND LIMITATION
+
+Spark job records are stored in individual backend memory.
+Dedicated routing prevents job status requests from
+reaching an instance that does not own the job.
+
+Spark job availability therefore depends on instance 1.
+Standard API requests benefit from dual-instance failover.
+Spark job records are not persisted across backend restarts.
+
+9. EVIDENCE COLLECTION ISSUE
+
+A file-writing timeout occurred during the original
+Spark status polling experiment.
+
+Gateway access logs independently confirmed all five
+successful status requests. The original log evidence
+was retained.
+
+10. CONCLUSION
+
+Round-robin load balancing, automatic failover,
+automatic recovery, and dedicated Spark routing
+were successfully demonstrated.
+
+Across the three load balancing experiments:
+Total requests: 60
+Successful responses: 60
+Failed responses: 0

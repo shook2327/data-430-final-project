@@ -1,0 +1,133 @@
+===== BACKEND 2 RECOVERY TIMELINE =====
+
+===== SAMPLE 1 =====
+Sun Dec  6 12:41:02 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::/failed_active_hc
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::/failed_active_hc
+
+===== SAMPLE 2 =====
+Sun Dec  6 12:41:08 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 3 =====
+Sun Dec  6 12:41:13 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 4 =====
+Sun Dec  6 12:41:18 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 5 =====
+Sun Dec  6 12:41:23 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 6 =====
+Sun Dec  6 12:41:28 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 7 =====
+Sun Dec  6 12:41:33 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 8 =====
+Sun Dec  6 12:41:38 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 9 =====
+Sun Dec  6 12:41:43 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 10 =====
+Sun Dec  6 12:41:48 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 11 =====
+Sun Dec  6 12:41:53 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy
+
+===== SAMPLE 12 =====
+Sun Dec  6 12:41:58 CST 2026
+Gateway:
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+Sidecar 1:
+local_app::127.0.0.1:8000::health_flags::healthy
+Sidecar 2:
+local_app::127.0.0.1:8001::health_flags::healthy

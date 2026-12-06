@@ -45,7 +45,7 @@ static_resources:
               - match:
                   prefix: /api/spark/jobs
                 route:
-                  cluster: backend_cluster
+                  cluster: spark_cluster
                   timeout: 120s
               - match:
                   prefix: /
@@ -97,6 +97,11 @@ static_resources:
               socket_address:
                 address: final_sidecar_1
                 port_value: 15001
+        - endpoint:
+            address:
+              socket_address:
+                address: final_sidecar_2
+                port_value: 15002
     circuit_breakers:
       thresholds:
       - priority: DEFAULT
@@ -104,3 +109,36 @@ static_resources:
         max_pending_requests: 50
         max_requests: 200
         max_retries: 3
+    common_lb_config:
+      healthy_panic_threshold:
+        value: 0
+  - name: spark_cluster
+    connect_timeout: 2s
+    type: STRICT_DNS
+    lb_policy: ROUND_ROBIN
+    health_checks:
+    - timeout: 2s
+      interval: 5s
+      unhealthy_threshold: 3
+      healthy_threshold: 2
+      http_health_check:
+        path: /health
+    load_assignment:
+      cluster_name: spark_cluster
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: final_sidecar_1
+                port_value: 15001
+    circuit_breakers:
+      thresholds:
+      - priority: DEFAULT
+        max_connections: 100
+        max_pending_requests: 50
+        max_requests: 200
+        max_retries: 3
+    common_lb_config:
+      healthy_panic_threshold:
+        value: 0

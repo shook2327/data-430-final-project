@@ -1,0 +1,30 @@
+AUTOMATIC REINTEGRATION TEST
+Backend instance 2 has been restarted.
+Total requests: 20
+
+Request 01: HTTP 200 | instance-1 | 304.52 ms
+Request 02: HTTP 200 | instance-2 | 227.92 ms
+Request 03: HTTP 200 | instance-1 | 29.83 ms
+Request 04: HTTP 200 | instance-2 | 19.65 ms
+Request 05: HTTP 200 | instance-1 | 12.57 ms
+Request 06: HTTP 200 | instance-2 | 15.80 ms
+Request 07: HTTP 200 | instance-1 | 12.20 ms
+Request 08: HTTP 200 | instance-2 | 12.68 ms
+Request 09: HTTP 200 | instance-1 | 15.92 ms
+Request 10: HTTP 200 | instance-2 | 18.86 ms
+Request 11: HTTP 200 | instance-1 | 19.18 ms
+Request 12: HTTP 200 | instance-2 | 13.14 ms
+Request 13: HTTP 200 | instance-1 | 9.71 ms
+Request 14: HTTP 200 | instance-2 | 23.73 ms
+Request 15: HTTP 200 | instance-1 | 23.72 ms
+Request 16: HTTP 200 | instance-2 | 19.46 ms
+Request 17: HTTP 200 | instance-1 | 29.02 ms
+Request 18: HTTP 200 | instance-2 | 11.76 ms
+Request 19: HTTP 200 | instance-1 | 26.35 ms
+Request 20: HTTP 200 | instance-2 | 11.13 ms
+
+===== REINTEGRATION SUMMARY =====
+HTTP 200 | instance-1: 10 requests
+HTTP 200 | instance-2: 10 requests
+Total requests: 20
+Average latency: 42.86 ms

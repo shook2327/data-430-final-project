@@ -1,0 +1,11 @@
+===== FAILOVER TEST: BEFORE OUTAGE =====
+Sun Dec  6 12:38:05 CST 2026
+spark_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+backend_cluster::172.19.0.7:15002::health_flags::healthy
+
+===== SIDECAR 1 =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== SIDECAR 2 =====
+local_app::127.0.0.1:8001::health_flags::healthy

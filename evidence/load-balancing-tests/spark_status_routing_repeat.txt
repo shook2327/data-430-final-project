@@ -1,0 +1,67 @@
+===== REPEATED SPARK STATUS VALIDATION =====
+Repeated because the original evidence file experienced a write timeout.
+
+===== SPARK STATUS REQUEST 1 =====
+Sun Dec  6 12:48:45 CST 2026
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:48:44 GMT
+server: envoy
+content-length: 328
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 6f761720-17bd-4749-ad1a-8a39aa2f557f
+x-envoy-upstream-service-time: 3
+
+{"job_id":"fe2c3ea5-5494-49bd-b346-71689ee517c0","status":"COMPLETED","number":1000,"submitted_at":"2026-12-06T18:45:21.807067+00:00","backend_instance":"instance-1","result":{"row_count":1000,"sum":500500,"spark_version":"3.5.6"},"started_at":"2026-12-06T18:45:21.807364+00:00","finished_at":"2026-12-06T18:45:30.026444+00:00"}
+
+===== SPARK STATUS REQUEST 2 =====
+Sun Dec  6 12:48:47 CST 2026
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:48:46 GMT
+server: envoy
+content-length: 328
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 04aad33e-ff9a-40dc-9d2c-5075522160ef
+x-envoy-upstream-service-time: 3
+
+{"job_id":"fe2c3ea5-5494-49bd-b346-71689ee517c0","status":"COMPLETED","number":1000,"submitted_at":"2026-12-06T18:45:21.807067+00:00","backend_instance":"instance-1","result":{"row_count":1000,"sum":500500,"spark_version":"3.5.6"},"started_at":"2026-12-06T18:45:21.807364+00:00","finished_at":"2026-12-06T18:45:30.026444+00:00"}
+
+===== SPARK STATUS REQUEST 3 =====
+Sun Dec  6 12:48:49 CST 2026
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:48:48 GMT
+server: envoy
+content-length: 328
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: c0367df2-6d1c-4440-b709-aa78c08c47ac
+x-envoy-upstream-service-time: 4
+
+{"job_id":"fe2c3ea5-5494-49bd-b346-71689ee517c0","status":"COMPLETED","number":1000,"submitted_at":"2026-12-06T18:45:21.807067+00:00","backend_instance":"instance-1","result":{"row_count":1000,"sum":500500,"spark_version":"3.5.6"},"started_at":"2026-12-06T18:45:21.807364+00:00","finished_at":"2026-12-06T18:45:30.026444+00:00"}
+
+===== SPARK STATUS REQUEST 4 =====
+Sun Dec  6 12:48:51 CST 2026
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:48:50 GMT
+server: envoy
+content-length: 328
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: dc4a202f-0aee-41cf-a929-16646cb754da
+x-envoy-upstream-service-time: 6
+
+{"job_id":"fe2c3ea5-5494-49bd-b346-71689ee517c0","status":"COMPLETED","number":1000,"submitted_at":"2026-12-06T18:45:21.807067+00:00","backend_instance":"instance-1","result":{"row_count":1000,"sum":500500,"spark_version":"3.5.6"},"started_at":"2026-12-06T18:45:21.807364+00:00","finished_at":"2026-12-06T18:45:30.026444+00:00"}
+
+===== SPARK STATUS REQUEST 5 =====
+Sun Dec  6 12:48:53 CST 2026
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 18:48:52 GMT
+server: envoy
+content-length: 328
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 2c5ef0e0-3ddf-494a-a4b6-b23bbc96b532
+x-envoy-upstream-service-time: 3
+
+{"job_id":"fe2c3ea5-5494-49bd-b346-71689ee517c0","status":"COMPLETED","number":1000,"submitted_at":"2026-12-06T18:45:21.807067+00:00","backend_instance":"instance-1","result":{"row_count":1000,"sum":500500,"spark_version":"3.5.6"},"started_at":"2026-12-06T18:45:21.807364+00:00","finished_at":"2026-12-06T18:45:30.026444+00:00"}

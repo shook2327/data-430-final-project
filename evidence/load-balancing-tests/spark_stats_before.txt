@@ -1,0 +1,3 @@
+cluster.spark_cluster.upstream_rq_retry: 0
+cluster.spark_cluster.upstream_rq_timeout: 0
+cluster.spark_cluster.upstream_rq_total: 0
