@@ -1,0 +1,96 @@
+Sun Dec  6 11:06:49 CST 2026
+
+===== SPARK MASTER LOGS =====
+26/12/06 17:00:34 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:00:49 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:01:04 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:01:19 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:01:34 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:01:49 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:02:04 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:02:19 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:02:34 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:02:49 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:03:04 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:03:19 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:03:34 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:03:49 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:04:04 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:04:19 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:04:34 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:04:49 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:05:04 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:05:19 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:05:34 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:05:49 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:06:04 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:06:19 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+26/12/06 17:06:34 WARN Master: Got heartbeat from unregistered worker worker-20261205201634-172.19.0.4-35519. This worker was never registered, so ignoring the heartbeat.
+
+===== SPARK MASTER STATUS =====
+{
+  "url" : "spark://172.19.0.3:7077",
+  "workers" : [ ],
+  "aliveworkers" : 0,
+  "cores" : 0,
+  "coresused" : 0,
+  "memory" : 0,
+  "memoryused" : 0,
+  "resources" : [ ],
+  "resourcesused" : [ ],
+  "activeapps" : [ ],
+  "completedapps" : [ {
+    "id" : "app-20261205205228-0000",
+    "starttime" : 1796503948024,
+    "name" : "FinalProjectVerification",
+    "cores" : 1,
+    "user" : "spark",
+    "memoryperexecutor" : 512,
+    "memoryperslave" : 512,
+    "resourcesperexecutor" : [ ],
+    "resourcesperslave" : [ ],
+    "submitdate" : "Sat Dec 05 20:52:28 UTC 2026",
+    "state" : "FINISHED",
+    "duration" : 9279
+  }, {
+    "id" : "app-20261205212258-0001",
+    "starttime" : 1796505778631,
+    "name" : "FinalProject-d84af5e1",
+    "cores" : 1,
+    "user" : "root",
+    "memoryperexecutor" : 512,
+    "memoryperslave" : 512,
+    "resourcesperexecutor" : [ ],
+    "resourcesperslave" : [ ],
+    "submitdate" : "Sat Dec 05 21:22:58 UTC 2026",
+    "state" : "FINISHED",
+    "duration" : 8108
+  }, {
+    "id" : "app-20261205222113-0002",
+    "starttime" : 1796509273618,
+    "name" : "FinalProject-8215117f",
+    "cores" : 1,
+    "user" : "root",
+    "memoryperexecutor" : 512,
+    "memoryperslave" : 512,
+    "resourcesperexecutor" : [ ],
+    "resourcesperslave" : [ ],
+    "submitdate" : "Sat Dec 05 22:21:13 UTC 2026",
+    "state" : "FINISHED",
+    "duration" : 11297
+  } ],
+  "activedrivers" : [ ],
+  "completeddrivers" : [ ],
+  "status" : "ALIVE"
+}
+===== GATEWAY HEALTH =====
+HTTP/1.1 503 Service Unavailable
+date: Sun, 06 Dec 2026 17:06:48 GMT
+server: envoy
+content-length: 78
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: b0a82016-7a4f-420b-b4d8-dc67b3516392
+x-envoy-upstream-service-time: 8
+
+{"status":"unhealthy","instance":"instance-1","postgresql":true,"spark":false}

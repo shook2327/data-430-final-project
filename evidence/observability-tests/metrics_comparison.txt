@@ -1,0 +1,16 @@
+
+===== GATEWAY METRICS =====
+Metric                       Before     After    Change
+-------------------------------------------------------
+downstream_rq_total              12        22       +10
+downstream_rq_2xx                 9        15        +6
+downstream_rq_4xx                 0         2        +2
+downstream_rq_5xx                 3         5        +2
+
+===== SIDECAR METRICS =====
+Metric                       Before     After    Change
+-------------------------------------------------------
+downstream_rq_total            2375      2388       +13
+downstream_rq_2xx               394       403        +9
+downstream_rq_4xx                 0         2        +2
+downstream_rq_5xx              1981      1983        +2

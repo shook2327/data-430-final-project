@@ -1,0 +1,15 @@
+===== SIX SUCCESSFUL REQUESTS =====
+Success request 1: HTTP 200
+Success request 2: HTTP 200
+Success request 3: HTTP 200
+Success request 4: HTTP 200
+Success request 5: HTTP 200
+Success request 6: HTTP 200
+
+===== TWO CLIENT ERRORS =====
+Client error 1: HTTP 404
+Client error 2: HTTP 404
+
+===== TWO SERVER ERRORS =====
+Server error 1: HTTP 503
+Server error 2: HTTP 503

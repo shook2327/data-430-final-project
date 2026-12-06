@@ -1,0 +1,43 @@
+DATA 430 Final Project
+Repeat Application Outage and Recovery Test
+December 6, 2026
+
+Configuration:
+Uvicorn keep-alive timeout: 65 seconds
+Envoy health check interval: 5 seconds
+Healthy threshold: 2
+Unhealthy threshold: 3
+
+Observed recovery timeline (CST):
+
+Time       Gateway     Sidecar
+11:21:10   Unhealthy   Unhealthy
+11:21:15   Healthy     Healthy
+11:21:20   Healthy     Healthy
+11:21:25   Healthy     Healthy
+11:21:30   Healthy     Healthy
+11:21:35   Healthy     Healthy
+11:21:40   Healthy     Healthy
+11:21:45   Healthy     Healthy
+11:21:50   Healthy     Healthy
+11:21:55   Healthy     Healthy
+11:22:01   Healthy     Healthy
+11:22:06   Healthy     Healthy
+
+Final verification at 11:22:32 CST:
+Gateway health: HTTP 200
+Table retrieval: HTTP 200
+Table count: 17
+PostgreSQL: Healthy
+Spark: Healthy
+Gateway cluster: Healthy
+Sidecar cluster: Healthy
+
+Neither Envoy proxy required a restart.
+
+Result: PASS - automatic recovery verified.
+
+Evidence note:
+The original timeline encountered a file-writing timeout.
+This summary was reconstructed from the actual Terminal
+output captured during the experiment.

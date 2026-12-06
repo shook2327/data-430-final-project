@@ -1,0 +1,41 @@
+===== REPEAT OUTAGE TEST: APPLICATION STOPPED =====
+Sun Dec  6 11:20:35 CST 2026
+
+===== GATEWAY REQUEST =====
+HTTP/1.1 503 Service Unavailable
+content-length: 167
+content-type: text/plain
+date: Sun, 06 Dec 2026 17:20:35 GMT
+server: envoy
+x-envoy-upstream-service-time: 0
+
+upstream connect error or disconnect/reset before headers. reset reason: remote connection failure, transport failure reason: delayed connect error: Connection refused
+===== SIDECAR REQUEST =====
+HTTP/1.1 503 Service Unavailable
+content-length: 167
+content-type: text/plain
+date: Sun, 06 Dec 2026 17:20:35 GMT
+server: envoy
+
+upstream connect error or disconnect/reset before headers. reset reason: remote connection failure, transport failure reason: delayed connect error: Connection refused
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::/failed_active_hc
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::/failed_active_hc
+
+===== CONTAINER STATUS =====
+NAMES                          STATUS
+final_backend_1                Exited (0) 48 seconds ago
+final_sidecar_1                Up 19 hours
+final_gateway                  Up 19 hours
+project2_airflow_webserver     Exited (143) 21 hours ago
+project2_airflow_scheduler     Exited (143) 21 hours ago
+project2-airflow-init-1        Exited (0) 4 weeks ago
+project2_spark_worker          Up 13 minutes
+project2_postgres              Up 21 hours (healthy)
+project2_spark_master          Up 21 hours
+project1-airflow-scheduler-1   Exited (1) 21 hours ago
+project1-airflow-webserver-1   Exited (137) 21 hours ago
+project1-airflow-init-1        Exited (0) 6 weeks ago
+project1_postgres              Exited (0) 21 hours ago

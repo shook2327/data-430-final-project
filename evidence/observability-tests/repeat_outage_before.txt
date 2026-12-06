@@ -1,0 +1,28 @@
+===== REPEAT OUTAGE TEST: BASELINE =====
+Sun Dec  6 11:19:39 CST 2026
+
+===== GATEWAY HEALTH =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 17:19:39 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 724cc808-a3dd-4670-9c04-afd5bfd39285
+x-envoy-upstream-service-time: 7
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== CONTAINER STATUS =====
+NAMES                   STATUS
+final_backend_1         Up 19 hours
+final_sidecar_1         Up 19 hours
+final_gateway           Up 19 hours
+project2_spark_worker   Up 12 minutes
+project2_postgres       Up 21 hours (healthy)
+project2_spark_master   Up 21 hours

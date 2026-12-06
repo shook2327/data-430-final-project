@@ -1,0 +1,39 @@
+===== REPEAT OUTAGE TEST: RECOVERED =====
+Sun Dec  6 11:22:32 CST 2026
+
+===== GATEWAY HEALTH =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 17:22:32 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: de5b3304-b798-4e08-b360-a69cdfbb8448
+x-envoy-upstream-service-time: 8
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== TABLE RETRIEVAL =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 17:22:32 GMT
+server: envoy
+content-length: 349
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: 0f0908cb-02be-4d69-92d7-edb98f555806
+x-envoy-upstream-service-time: 10
+
+{"table_count":17,"tables":["category_prices","category_sales","customer_analytics","customer_category_sales","customer_type_distribution","customers","daily_sales","discount_summary","inventory_status","monthly_sales","order_status_summary","orders","payment_method_summary","product_sales","products","revenue_by_city","revenue_by_customer_type"]}
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== CONTAINER STATUS =====
+NAMES                   STATUS
+final_backend_1         Up About a minute
+final_sidecar_1         Up 19 hours
+final_gateway           Up 19 hours
+project2_spark_worker   Up 15 minutes
+project2_postgres       Up 21 hours (healthy)
+project2_spark_master   Up 21 hours

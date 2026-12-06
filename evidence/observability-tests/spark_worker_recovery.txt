@@ -1,0 +1,29 @@
+Sun Dec  6 11:11:04 CST 2026
+
+===== GATEWAY HEALTH =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 17:11:03 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: eb441712-6f33-46fa-a4c2-3e33e5c3842d
+x-envoy-upstream-service-time: 6
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== SIDECAR HEALTH =====
+HTTP/1.1 200 OK
+date: Sun, 06 Dec 2026 17:11:03 GMT
+server: envoy
+content-length: 75
+content-type: application/json
+x-backend-instance: instance-1
+x-request-id: f393d445-33ae-4bc5-92f7-6bf3d4e0abea
+x-envoy-upstream-service-time: 4
+
+{"status":"healthy","instance":"instance-1","postgresql":true,"spark":true}
+===== GATEWAY CLUSTER =====
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+
+===== SIDECAR CLUSTER =====
+local_app::127.0.0.1:8000::health_flags::healthy

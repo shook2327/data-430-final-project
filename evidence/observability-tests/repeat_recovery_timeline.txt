@@ -1,0 +1,22 @@
+===== AUTOMATIC RECOVERY MONITORING =====
+
+===== SAMPLE 1 =====
+Sun Dec  6 11:21:10 CST 2026
+Gateway:
+backend_cluster::172.19.0.5:15001::health_flags::/failed_active_hc
+Sidecar:
+local_app::127.0.0.1:8000::health_flags::/failed_active_hc
+
+===== SAMPLE 2 =====
+Sun Dec  6 11:21:15 CST 2026
+Gateway:
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+Sidecar:
+local_app::127.0.0.1:8000::health_flags::healthy
+
+===== SAMPLE 3 =====
+Sun Dec  6 11:21:20 CST 2026
+Gateway:
+backend_cluster::172.19.0.5:15001::health_flags::healthy
+Sidecar:
+local_app::127.0.0.1:8000::health_flags::healthy
