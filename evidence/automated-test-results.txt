@@ -1,0 +1,54 @@
+/Users/jennifershook/Library/CloudStorage/OneDrive-FranklinUniversity/DATA 430/Final Project/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform darwin -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- /Users/jennifershook/Library/CloudStorage/OneDrive-FranklinUniversity/DATA 430/Final Project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/jennifershook/Library/CloudStorage/OneDrive-FranklinUniversity/DATA 430/Final Project
+plugins: locust-2.48.0, anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 30 items
+
+tests/test_advanced.py::test_sql_result_accuracy PASSED
+tests/test_advanced.py::test_sql_result_truncation PASSED
+tests/test_advanced.py::test_rejected_write_statements[DELETE FROM nonexistent_test_table] PASSED
+tests/test_advanced.py::test_rejected_write_statements[DROP TABLE nonexistent_test_table] PASSED
+tests/test_advanced.py::test_rejected_write_statements[UPDATE nonexistent_test_table SET value = 1] PASSED
+tests/test_advanced.py::test_rejected_write_statements[INSERT INTO nonexistent_test_table VALUES (1)] PASSED
+tests/test_advanced.py::test_rejected_multiple_statements PASSED
+tests/test_advanced.py::test_rejected_sql_comments[SELECT 1 -- test comment] PASSED
+tests/test_advanced.py::test_rejected_sql_comments[SELECT 1 /* test comment */] PASSED
+tests/test_advanced.py::test_spark_job_execution 
+Spark job submitted: 4d06a54e-756c-4035-9fb5-4cf17a8eea40
+Spark job completed successfully.
+Rows processed: 100
+Calculated sum: 5050
+Polling time: 6.03 seconds
+PASSED
+tests/test_api.py::test_health PASSED
+tests/test_api.py::test_list_tables PASSED
+tests/test_api.py::test_table_schema PASSED
+tests/test_api.py::test_nonexistent_table PASSED
+tests/test_api.py::test_valid_sql_query PASSED
+tests/test_api.py::test_invalid_row_limit[0] PASSED
+tests/test_api.py::test_invalid_row_limit[1001] PASSED
+tests/test_api.py::test_empty_sql_query PASSED
+tests/test_api.py::test_invalid_spark_input[0] PASSED
+tests/test_api.py::test_invalid_spark_input[1000001] PASSED
+tests/test_api.py::test_nonexistent_spark_job PASSED
+tests/test_api.py::test_slow_endpoint PASSED
+tests/test_api.py::test_failure_endpoint PASSED
+tests/test_routing.py::test_load_balancing 
+Backend request distribution:
+Instance 1: 10
+Instance 2: 10
+PASSED
+tests/test_routing.py::test_backend_instance_header PASSED
+tests/test_routing.py::test_request_id_header PASSED
+tests/test_routing.py::test_unique_request_ids PASSED
+tests/test_routing.py::test_dedicated_spark_routing PASSED
+tests/test_routing.py::test_sidecar_health[http://localhost:15001-instance-1] PASSED
+tests/test_routing.py::test_sidecar_health[http://localhost:15002-instance-2] PASSED
+
+============================== 30 passed in 7.72s ==============================

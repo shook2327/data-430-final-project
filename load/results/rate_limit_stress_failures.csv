@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/health - rate limit test,CatchResponseError('Expected rate limit: HTTP 429'),5106,2026-12-12T01:30:27Z,2026-12-12T01:31:23Z
