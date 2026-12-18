@@ -1,0 +1,33 @@
+cluster.local_app.external.upstream_rq_200: 300
+cluster.local_app.external.upstream_rq_2xx: 300
+cluster.local_app.external.upstream_rq_completed: 300
+cluster.local_app.internal.upstream_rq_200: 4
+cluster.local_app.internal.upstream_rq_2xx: 4
+cluster.local_app.internal.upstream_rq_completed: 4
+cluster.local_app.upstream_rq_0rtt: 0
+cluster.local_app.upstream_rq_200: 304
+cluster.local_app.upstream_rq_2xx: 304
+cluster.local_app.upstream_rq_active: 0
+cluster.local_app.upstream_rq_cancelled: 0
+cluster.local_app.upstream_rq_completed: 304
+cluster.local_app.upstream_rq_maintenance_mode: 0
+cluster.local_app.upstream_rq_max_duration_reached: 0
+cluster.local_app.upstream_rq_pending_active: 0
+cluster.local_app.upstream_rq_pending_failure_eject: 0
+cluster.local_app.upstream_rq_pending_overflow: 0
+cluster.local_app.upstream_rq_pending_total: 4
+cluster.local_app.upstream_rq_per_try_idle_timeout: 0
+cluster.local_app.upstream_rq_per_try_timeout: 0
+cluster.local_app.upstream_rq_retry: 0
+cluster.local_app.upstream_rq_retry_backoff_exponential: 0
+cluster.local_app.upstream_rq_retry_backoff_ratelimited: 0
+cluster.local_app.upstream_rq_retry_limit_exceeded: 0
+cluster.local_app.upstream_rq_retry_overflow: 0
+cluster.local_app.upstream_rq_retry_success: 0
+cluster.local_app.upstream_rq_rx_reset: 0
+cluster.local_app.upstream_rq_timeout: 0
+cluster.local_app.upstream_rq_total: 304
+cluster.local_app.upstream_rq_tx_reset: 0
+cluster.local_app.external.upstream_rq_time: P0(7,4) P25(7.025,6.081081081081081) P50(7.05,10.428571428571429) P75(7.075,12.921052631578947) P90(7.09,14.666666666666666) P95(7.095,16) P99(7.099,18) P99.5(7.0995,22.5) P99.9(7.0999,136.9999999999999) P100(7.1,140)
+cluster.local_app.internal.upstream_rq_time: P0(nan,6) P25(nan,6.1) P50(nan,8.1) P75(nan,9.1) P90(nan,46.6) P95(nan,46.8) P99(nan,46.96) P99.5(nan,46.98) P99.9(nan,46.996) P100(nan,47)
+cluster.local_app.upstream_rq_time: P0(7,4) P25(7.025,6.081578947368421) P50(7.05,10.357142857142858) P75(7.075,12.921052631578947) P90(7.09,14.700000000000001) P95(7.095,16.080000000000002) P99(7.099,20.95999999999998) P99.5(7.0995,46.48000000000002) P99.9(7.0999,136.96000000000026) P100(7.1,140)

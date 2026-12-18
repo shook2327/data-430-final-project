@@ -1,0 +1,5 @@
+===== final_gateway =====
+{"response_flags":"-","method":"GET","protocol":"HTTP/1.1","request_id":"5521396a-e352-45c3-8c21-6415a733b79a","upstream_host":"172.19.0.6:15002","backend_instance":"instance-2","start_time":"2026-12-18T18:34:46.921Z","path":"/api/tables","upstream_cluster":"backend_cluster","duration_ms":6,"response_code":200}
+===== final_sidecar_1 =====
+===== final_sidecar_2 =====
+{"sidecar":"instance-2","upstream_host":"127.0.0.1:8001","path":"/api/tables","duration_ms":6,"start_time":"2026-12-18T18:34:46.922Z","response_code":200,"request_id":"5521396a-e352-45c3-8c21-6415a733b79a","upstream_cluster":"local_app","response_flags":"-","method":"GET","backend_instance":"instance-2"}

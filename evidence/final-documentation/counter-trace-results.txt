@@ -1,0 +1,27 @@
+
+===== Proxy admin port 9901 =====
+cluster.backend_cluster.internal.upstream_rq_200: 8 -> 9 (+1)
+cluster.backend_cluster.upstream_rq_200: 8 -> 9 (+1)
+cluster.backend_cluster.upstream_rq_total: 8 -> 9 (+1)
+http.admin.downstream_rq_2xx: 7 -> 8 (+1)
+http.admin.downstream_rq_total: 7 -> 8 (+1)
+http.edge_http.downstream_rq_2xx: 8 -> 9 (+1)
+http.edge_http.downstream_rq_total: 8 -> 9 (+1)
+listener.0.0.0.0_10000.http.edge_http.downstream_rq_2xx: 8 -> 9 (+1)
+listener.admin.http.admin.downstream_rq_2xx: 7 -> 8 (+1)
+
+===== Proxy admin port 9902 =====
+http.admin.downstream_rq_2xx: 7 -> 8 (+1)
+http.admin.downstream_rq_total: 7 -> 8 (+1)
+listener.admin.http.admin.downstream_rq_2xx: 7 -> 8 (+1)
+
+===== Proxy admin port 9903 =====
+cluster.local_app.internal.upstream_rq_200: 4 -> 5 (+1)
+cluster.local_app.upstream_rq_200: 314 -> 315 (+1)
+cluster.local_app.upstream_rq_total: 314 -> 315 (+1)
+http.admin.downstream_rq_2xx: 7 -> 8 (+1)
+http.admin.downstream_rq_total: 7 -> 8 (+1)
+http.inbound_http.downstream_rq_2xx: 314 -> 315 (+1)
+http.inbound_http.downstream_rq_total: 314 -> 315 (+1)
+listener.0.0.0.0_15002.http.inbound_http.downstream_rq_2xx: 314 -> 315 (+1)
+listener.admin.http.admin.downstream_rq_2xx: 7 -> 8 (+1)
